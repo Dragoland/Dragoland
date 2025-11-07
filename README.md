@@ -66,11 +66,7 @@ class StudentDeveloper:
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:norland.chavez333@gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/diario_del_informatico)
 
-</div>
-https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white
-https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white
-https://img.shields.io/badge/-telegram-red?color=white&logo=telegram&logoColor=black
 </div><div align="center">
 
 ⭐️ "El software es como el arte: debemos crearlo con pasión y perfección"
-</div> ```
+</div>
